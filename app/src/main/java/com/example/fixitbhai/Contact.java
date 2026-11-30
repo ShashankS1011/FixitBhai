@@ -124,7 +124,7 @@ public class Contact implements Serializable {
     public void setCity(@Nullable String city) { this.city = sanitizeCityName(city); }
 
     public float getRating() { return rating; }
-    public void setRating(float rating) { this.rating = rating; }
+    public void setRating(float rating) { this.rating = Math.max(0.0f, Math.min(5.0f, rating)); }
 
     public String getNotes() { return notes != null ? notes : ""; }
     public void setNotes(String notes) { this.notes = notes; }

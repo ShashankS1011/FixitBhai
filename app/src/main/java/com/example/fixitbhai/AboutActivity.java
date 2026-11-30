@@ -60,7 +60,7 @@ public class AboutActivity extends AppCompatActivity {
 
         android.widget.TextView tvVersion = findViewById(R.id.tvVersion);
         if (tvVersion != null) {
-            tvVersion.setText("Version " + BuildConfig.VERSION_NAME);
+            tvVersion.setText(getString(R.string.version_text, BuildConfig.VERSION_NAME));
         }
 
         com.google.android.material.button.MaterialButton btnCheckUpdates = findViewById(R.id.btnCheckUpdates);

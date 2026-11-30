@@ -40,6 +40,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         super.onConfigure(db);
         try {
             db.enableWriteAheadLogging();
+            db.execSQL("PRAGMA foreign_keys = ON;");
         } catch (Exception ignored) {}
     }
 
@@ -157,6 +158,10 @@ public class DatabaseHelper extends SQLiteOpenHelper {
                 db.insertWithOnConflict(TABLE_CONTACTS, null, values, SQLiteDatabase.CONFLICT_REPLACE);
             }
             db.setTransactionSuccessful();
+        } catch (Exception e) {
+            try {
+                com.google.firebase.crashlytics.FirebaseCrashlytics.getInstance().recordException(e);
+            } catch (Exception ignored) {}
         } finally {
             db.endTransaction();
             db.close();
@@ -440,6 +445,10 @@ public class DatabaseHelper extends SQLiteOpenHelper {
                 }
             }
             db.setTransactionSuccessful();
+        } catch (Exception e) {
+            try {
+                com.google.firebase.crashlytics.FirebaseCrashlytics.getInstance().recordException(e);
+            } catch (Exception ignored) {}
         } finally {
             db.endTransaction();
             db.close();

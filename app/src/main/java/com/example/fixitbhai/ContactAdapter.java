@@ -76,7 +76,13 @@ public class ContactAdapter extends RecyclerView.Adapter<ContactAdapter.ContactV
 
         if (holder.tvAvatar != null) {
             String name = contact.getName();
-            String initial = (name != null && !name.trim().isEmpty()) ? name.trim().substring(0, 1).toUpperCase() : "F";
+            String initial = "F";
+            if (name != null && !name.trim().isEmpty()) {
+                char firstChar = name.trim().charAt(0);
+                if (Character.isLetterOrDigit(firstChar)) {
+                    initial = String.valueOf(firstChar).toUpperCase();
+                }
+            }
             holder.tvAvatar.setText(initial);
         }
 

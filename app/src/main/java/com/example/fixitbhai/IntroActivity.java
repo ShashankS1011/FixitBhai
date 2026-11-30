@@ -45,6 +45,9 @@ public class IntroActivity extends AppCompatActivity {
         setContentView(R.layout.activity_intro);
 
         viewPagerIntro = findViewById(R.id.viewPagerIntro);
+        if (viewPagerIntro != null) {
+            viewPagerIntro.setOffscreenPageLimit(1);
+        }
         tvStepIndicator = findViewById(R.id.tvStepIndicator);
         btnNextIntro = findViewById(R.id.btnNextIntro);
         MaterialButton btnSkipIntro = findViewById(R.id.btnSkipIntro);

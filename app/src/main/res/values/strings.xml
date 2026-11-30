@@ -11,7 +11,7 @@
     <string name="no_contacts_title">No Contacts Found</string>
     <string name="no_contacts_subtitle">Tap the cloud icon above or search to scan contacts.</string>
     <string name="about_title">About FixitBhai</string>
-    <string name="version_text">Version 1.0</string>
+    <string name="version_text">Version %1$s</string>
     <string name="btn_save_changes">Save Changes</string>
     <string name="btn_delete_contact">Delete Contact</string>
     <string name="btn_share_contact">Share Contact</string>
