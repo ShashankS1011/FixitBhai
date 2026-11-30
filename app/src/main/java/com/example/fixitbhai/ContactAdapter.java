@@ -27,6 +27,7 @@ import java.util.List;
 
 public class ContactAdapter extends RecyclerView.Adapter<ContactAdapter.ContactViewHolder> implements Filterable {
 
+    private static final java.util.regex.Pattern DIGITS_ONLY_PATTERN = java.util.regex.Pattern.compile("[^0-9]");
     private final List<Contact> contactListFiltered;
     private List<Contact> contactListFull;
 
@@ -385,7 +386,7 @@ public class ContactAdapter extends RecyclerView.Adapter<ContactAdapter.ContactV
                         || (isEmergencyFilter && item.isEmergency())
                         || (item.getCategory() != null && item.getCategory().toLowerCase().contains(categoryPattern))
                         || (item.getName() != null && item.getName().toLowerCase().contains(categoryPattern))
-                        || (item.getPhone() != null && item.getPhone().replaceAll("[^0-9]", "").contains(categoryPattern))
+                        || (item.getPhone() != null && DIGITS_ONLY_PATTERN.matcher(item.getPhone()).replaceAll("").contains(categoryPattern))
                         || (item.getNotes() != null && item.getNotes().toLowerCase().contains(categoryPattern))
                         || (item.getReviewTags() != null && item.getReviewTags().toLowerCase().contains(categoryPattern));
 
