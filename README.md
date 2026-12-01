@@ -13,6 +13,7 @@ Never lose the contact number of a verified local technician again or confuse th
 
 ## Table of Contents
 - [Key Features](#key-features)
+- [Executive UI/UX Design System](#executive-uiux-design-system)
 - [Architecture & Data Flow](#architecture--data-flow)
 - [Admin Moderation & Security](#admin-moderation--security)
 - [Tech Stack](#tech-stack)
@@ -34,6 +35,21 @@ Never lose the contact number of a verified local technician again or confuse th
 - **Blacklist / Do Not Call Warning:** Mark bad service providers or unreliable technicians with a visible warning banner to prevent accidental re-hiring.
 - **SQLite Pre-Fetched Cursor Indexing & Async QR Generation:** Column indices pre-fetched once per query set for ~30% faster SQLite contact list parsing, paired with background thread QR matrix encoding.
 - **Crashlytics Production Analytics:** Integrated Firebase Crashlytics with an Admin-only Crash Logs and Force Test Crash tool for robust error tracking.
+
+---
+
+## Executive UI/UX Design System
+
+FixitBhai features an **Executive Obsidian Dark Design System** designed for high-end Android displays:
+
+| Component | Design Specification | Color Token |
+| :--- | :--- | :--- |
+| **Background Surface** | Deep OLED Midnight Obsidian | `#070A10` |
+| **Card Containers** | Dark Glassmorphic Surface (`20dp` radius) | `#0F1622` |
+| **Glass Borders** | Subtle Slate Stroke (`1dp`) | `#1E293B` |
+| **Primary Accent** | Electric Indigo & Cyan Glow | `#4F46E5` / `#06B6D4` |
+| **Action Squircles** | Glassmorphic Call, WhatsApp, Share Buttons | `#121A28` |
+| **Brand Monogram** | Minimalist "F" Emblem Squircle | `#111827` |
 
 ---
 
@@ -89,7 +105,7 @@ FixitBhai incorporates strict role-based authorization to protect the public clo
 - **UI Framework:** Android Material Components (Material 3), RecyclerView, CoordinatorLayout, ConstraintLayout, ViewPager2
 - **Database & Cloud:** SQLite (`DatabaseHelper` with `cloud_cache` & Write-Ahead Logging WAL mode), Firebase Authentication, Firebase Firestore, Firebase Crashlytics
 - **Security & Analysis:** GitHub CodeQL, Dependabot Security Analysis, ProGuard/R8
-- **Testing:** 58 Automated JUnit Unit Tests (100% pass rate), Espresso UI Instrumented Test Harness
+- **Testing:** 72 Automated JUnit Unit Tests (100% pass rate), Espresso UI Instrumented Test Harness
 - **CI/CD:** GitHub Actions with build caching & concurrency control (Automated Build, Test, CodeQL Analysis, Release APK)
 
 ---
