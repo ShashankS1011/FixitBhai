@@ -5,35 +5,35 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Outer Sleek Cyan Ring Accent -->
+    <!-- Outer Precision Cyan Ring -->
     <path
         android:fillColor="#00000000"
-        android:pathData="M54,18 C73.88,18 90,34.12 90,54 C90,73.88 73.88,90 54,90 C34.12,90 18,73.88 18,54 C18,34.12 34.12,18 54,18 Z"
-        android:strokeColor="#38BDF8"
+        android:pathData="M54,16 C74.98,16 92,33.02 92,54 C92,74.98 74.98,92 54,92 C33.02,92 16,74.98 16,54 C16,33.02 33.02,16 54,16 Z"
+        android:strokeColor="#06B6D4"
         android:strokeWidth="1.5" />
 
-    <!-- Outer Hexagon Badge Body with Precision Geometry -->
+    <!-- Outer Executive Hexagon Badge -->
     <path
-        android:fillColor="#2563EB"
-        android:pathData="M54,23 L79,37.4 V66.6 L54,81 L29,66.6 V37.4 Z" />
+        android:fillColor="#4F46E5"
+        android:pathData="M54,21 L81,36.5 V67.5 L54,83 L27,67.5 V36.5 Z" />
 
-    <!-- Inner Dark Core Glass Shield -->
+    <!-- Inner Dark Obsidian Core Shield -->
     <path
-        android:fillColor="#0F172A"
-        android:pathData="M54,27 C68,27 75,34 75,54 C75,74 68,77 54,77 C40,77 33,74 33,54 C33,34 40,27 54,27 Z" />
+        android:fillColor="#0F1622"
+        android:pathData="M54,25 C70,25 77,32 77,54 C77,76 70,79 54,79 C38,79 31,76 31,54 C31,32 38,25 54,25 Z" />
 
-    <!-- Precision Monogram 'F' with Integrated Wrench Form -->
+    <!-- Precision Executive Monogram 'F' with Tool Silhouette -->
     <path
         android:fillColor="#F8FAFC"
-        android:pathData="M40,36 H68 C68,36 68,43 62,43 H49 V49 H63 V57 H49 V70 H40 Z" />
+        android:pathData="M41,34 H68 C68,34 68,42 61,42 H49 V49 H63 V57 H49 V71 H41 Z" />
 
-    <!-- Metallic Cyan Wrench Head Accent -->
+    <!-- Electric Cyan Accent Tip -->
     <path
-        android:fillColor="#38BDF8"
-        android:pathData="M62,36 C66,36 68,39 68,43 H62 Z" />
+        android:fillColor="#06B6D4"
+        android:pathData="M61,34 C66,34 68,37 68,42 H61 Z" />
 
-    <!-- Active Service Availability Indicator Glow Dot -->
+    <!-- Emerald Active Status Indicator -->
     <path
         android:fillColor="#10B981"
-        android:pathData="M67,61 A4.5,4.5 0 1,0 67,70 A4.5,4.5 0 1,0 67,61 Z" />
+        android:pathData="M66,62 A4.5,4.5 0 1,0 66,71 A4.5,4.5 0 1,0 66,62 Z" />
 </vector>

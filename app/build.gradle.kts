@@ -12,8 +12,8 @@ android {
         applicationId = "com.example.fixitbhai"
         minSdk = 24
         targetSdk = 37
-        versionCode = 116
-        versionName = "41.0.0"
+        versionCode = 117
+        versionName = "42.0.0"
 
         androidResources {
             localeFilters += setOf("en")
