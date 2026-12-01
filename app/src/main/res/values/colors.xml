@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Ultra-Modern Deep Midnight Slate Palette -->
-    <color name="bg_dark">#090D16</color>
-    <color name="surface_dark">#111827</color>
-    <color name="surface_variant">#1F2937</color>
-    <color name="surface_container">#131C2E</color>
+    <!-- Ultra-Sleek Executive Obsidian Palette -->
+    <color name="bg_dark">#070A10</color>
+    <color name="surface_dark">#0F1622</color>
+    <color name="surface_variant">#1A2332</color>
+    <color name="surface_container">#121A28</color>
 
-    <color name="primary_blue">#3B82F6</color>
-    <color name="primary_blue_variant">#2563EB</color>
-    <color name="accent_blue">#60A5FA</color>
+    <color name="primary_blue">#4F46E5</color>
+    <color name="primary_blue_variant">#4338CA</color>
+    <color name="accent_blue">#6366F1</color>
     <color name="accent_cyan">#06B6D4</color>
     <color name="accent_green">#10B981</color>
-    <color name="accent_red">#EF4444</color>
+    <color name="accent_red">#F43F5E</color>
     <color name="accent_yellow">#F59E0B</color>
 
-    <color name="card_stroke">#1F2937</color>
-    <color name="chip_bg">#111827</color>
+    <color name="card_stroke">#1E293B</color>
+    <color name="chip_bg">#0F1622</color>
 
-    <color name="text_primary">#F9FAFB</color>
-    <color name="text_secondary">#9CA3AF</color>
-    <color name="text_muted">#6B7280</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
 </resources>
