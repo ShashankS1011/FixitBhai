@@ -141,32 +141,32 @@
 
                 <ImageButton
                     android:id="@+id/btnShare"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_action_button_share"
                     android:contentDescription="Share Contact"
-                    android:padding="8dp"
+                    android:padding="9dp"
                     android:src="@drawable/ic_share"
-                    app:tint="@color/text_secondary" />
+                    app:tint="@color/accent_cyan" />
 
                 <ImageButton
                     android:id="@+id/btnWhatsApp"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:layout_marginStart="4dp"
-                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_action_button_whatsapp"
                     android:contentDescription="@string/btn_whatsapp"
-                    android:padding="8dp"
+                    android:padding="9dp"
                     android:src="@drawable/ic_whatsapp" />
 
                 <ImageButton
                     android:id="@+id/btnCall"
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:layout_marginStart="4dp"
-                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_action_button_call"
                     android:contentDescription="Call Contact"
-                    android:padding="8dp"
+                    android:padding="9dp"
                     android:src="@drawable/ic_phone"
                     app:tint="@color/accent_blue" />
             </LinearLayout>
