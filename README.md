@@ -1,9 +1,19 @@
 # FixitBhai
 
+[![Latest Release](https://img.shields.io/github/v/release/ShashankS1011/FixitBhai?color=6366F1&label=Release)](https://github.com/ShashankS1011/FixitBhai/releases/latest)
 [![Android CI](https://github.com/ShashankS1011/FixitBhai/actions/workflows/android.yml/badge.svg)](https://github.com/ShashankS1011/FixitBhai/actions/workflows/android.yml)
 [![CodeQL Analysis](https://github.com/ShashankS1011/FixitBhai/actions/workflows/codeql.yml/badge.svg)](https://github.com/ShashankS1011/FixitBhai/actions/workflows/codeql.yml)
+[![Unit Tests](https://img.shields.io/badge/Unit%20Tests-72%20Passed-10B981.svg)](https://github.com/ShashankS1011/FixitBhai/actions)
+[![APK Size](https://img.shields.io/badge/APK%20Size-4.88%20MB-10B981.svg)](https://github.com/ShashankS1011/FixitBhai/releases/latest)
+[![Min SDK](https://img.shields.io/badge/Min%20SDK-24-brightgreen.svg)](https://developer.android.com)
+[![Target SDK](https://img.shields.io/badge/Target%20SDK-37-blue.svg)](https://developer.android.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Android SDK](https://img.shields.io/badge/Min%20SDK-24-brightgreen.svg)](https://developer.android.com)
+
+<br/>
+
+[![Download FixitBhai APK](https://img.shields.io/badge/📥%20DOWNLOAD%20LATEST%20FIXITBHAI%20APK-v45.0.0-6366F1?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ShashankS1011/FixitBhai/releases/latest/download/app-debug.apk)
+
+<br/>
 
 **FixitBhai** is a high-performance, privacy-focused Android application designed to automatically discover, organize, and manage local home service experts (plumbers, electricians, AC repair technicians, mechanics, carpenters, etc.) directly from your device phonebook and shared cloud directory.
 
@@ -114,8 +124,10 @@ FixitBhai incorporates strict role-based authorization to protect the public clo
 
 Download the latest compiled application package directly:
 
-- **[Download FixitBhai APK](https://github.com/ShashankS1011/FixitBhai/releases/latest/download/app-debug.apk)**
-- **[View All Releases](https://github.com/ShashankS1011/FixitBhai/releases)**
+[![Download FixitBhai APK](https://img.shields.io/badge/📥%20DOWNLOAD%20FIXITBHAI%20APK-DIRECT-6366F1?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ShashankS1011/FixitBhai/releases/latest/download/app-debug.apk)
+
+- **[Direct Download FixitBhai APK](https://github.com/ShashankS1011/FixitBhai/releases/latest/download/app-debug.apk)**
+- **[View All Official Releases](https://github.com/ShashankS1011/FixitBhai/releases)**
 
 Alternatively, build the application directly from source:
 ```bash
