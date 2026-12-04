@@ -188,7 +188,12 @@ public class ContactAdapter extends RecyclerView.Adapter<ContactAdapter.ContactV
                                         .set(cloudPayload.toMap())
                                         .addOnSuccessListener(aVoid -> {
                                             Toast.makeText(context, contact.getName() + " published to " + city + " cloud directory!", Toast.LENGTH_SHORT).show();
-                                            notifyItemChanged(position);
+                                            int pos = holder.getBindingAdapterPosition();
+                                            if (pos != RecyclerView.NO_POSITION && pos < contactListFiltered.size()) {
+                                                notifyItemChanged(pos);
+                                            } else {
+                                                notifyDataSetChanged();
+                                            }
                                         })
                                         .addOnFailureListener(e -> Toast.makeText(context, "Cloud upload failed: " + e.getMessage(), Toast.LENGTH_SHORT).show());
                             } else if (which == 1) {
@@ -200,7 +205,12 @@ public class ContactAdapter extends RecyclerView.Adapter<ContactAdapter.ContactV
                                         .delete()
                                         .addOnSuccessListener(aVoid -> {
                                             Toast.makeText(context, contact.getName() + " deleted from " + city + " cloud directory!", Toast.LENGTH_SHORT).show();
-                                            notifyItemChanged(position);
+                                            int pos = holder.getBindingAdapterPosition();
+                                            if (pos != RecyclerView.NO_POSITION && pos < contactListFiltered.size()) {
+                                                notifyItemChanged(pos);
+                                            } else {
+                                                notifyDataSetChanged();
+                                            }
                                         })
                                         .addOnFailureListener(e -> Toast.makeText(context, "Cloud deletion failed: " + e.getMessage(), Toast.LENGTH_SHORT).show());
                             }
@@ -351,6 +361,7 @@ public class ContactAdapter extends RecyclerView.Adapter<ContactAdapter.ContactV
             Contact removed = contactListFiltered.remove(position);
             contactListFull.remove(removed);
             notifyItemRemoved(position);
+            notifyItemRangeChanged(position, contactListFiltered.size() - position);
         }
     }
 
